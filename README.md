@@ -7,18 +7,18 @@ The goal is to convert raw COVID-19 data into meaningful insights using Excel fo
 
 The analysis is based on an Excel dataset containing COVID-19 statistics for multiple countries.
 Key columns in the dataset include:
-  -Country/Region
-  -Confirmed Cases
-  -Deaths
-  -Recovered
-  -Active Cases
-  -Population
-  -Continent
-  -Date of First Case
-  -Death Rate (calculated)
-  -Recovery Rate (calculated)
-  -Infection Rate (per population)
-  -Category (High Risk / Medium Risk / Low Risk)
+  1.Country/Region
+  2.Confirmed Cases
+  3.Deaths
+  4.Recovered
+  5.Active Cases
+  6.Population
+  7.Continent
+  8.Date of First Case
+  9.Death Rate (calculated)
+  10.Recovery Rate (calculated)
+  11.Infection Rate (per population)
+  12.Category (High Risk / Medium Risk / Low Risk)
 
 🧹 **Data Cleaning & Processing**
 
